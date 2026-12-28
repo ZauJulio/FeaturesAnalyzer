@@ -2201,12 +2201,12 @@ files = [
 ]
 
 [package.extras]
-docs = ["furo ; extra == "docs"", "olefile ; extra == "docs"", "sphinx (>=8.2) ; extra == "docs"", "sphinx-autobuild ; extra == "docs"", "sphinx-copybutton ; extra == "docs"", "sphinx-inline-tabs ; extra == "docs"", "sphinxext-opengraph ; extra == "docs""]
-fpx = ["olefile ; extra == "fpx""]
-mic = ["olefile ; extra == "mic""]
-test-arrow = ["arro3-compute ; extra == "test-arrow"", "arro3-core ; extra == "test-arrow"", "nanoarrow ; extra == "test-arrow"", "pyarrow ; extra == "test-arrow""]
-tests = ["coverage (>=7.4.2) ; extra == "tests"", "defusedxml ; extra == "tests"", "markdown2 ; extra == "tests"", "olefile ; extra == "tests"", "packaging ; extra == "tests"", "psutil ; (sys_platform == "linux" or sys_platform == "darwin")", "pytest ; extra == "tests"", "pytest-cov ; extra == "tests"", "pytest-timeout ; extra == "tests"", "pytest-xdist ; extra == "tests"", "setuptools ; extra == "tests"", "trove-classifiers (>=2024.10.12) ; extra == "tests""]
-xmp = ["defusedxml ; extra == "xmp""]
+docs = ["furo ; extra == \"docs\"", "olefile ; extra == \"docs\"", "sphinx (>=8.2) ; extra == \"docs\"", "sphinx-autobuild ; extra == \"docs\"", "sphinx-copybutton ; extra == \"docs\"", "sphinx-inline-tabs ; extra == \"docs\"", "sphinxext-opengraph ; extra == \"docs\""]
+fpx = ["olefile ; extra == \"fpx\""]
+mic = ["olefile ; extra == \"mic\""]
+test-arrow = ["arro3-compute ; extra == \"test-arrow\"", "arro3-core ; extra == \"test-arrow\"", "nanoarrow ; extra == \"test-arrow\"", "pyarrow ; extra == \"test-arrow\""]
+tests = ["coverage (>=7.4.2) ; extra == \"tests\"", "defusedxml ; extra == \"tests\"", "markdown2 ; extra == \"tests\"", "olefile ; extra == \"tests\"", "packaging ; extra == \"tests\"", "psutil ; (sys_platform == \"linux\" or sys_platform == \"darwin\")", "pytest ; extra == \"tests\"", "pytest-cov ; extra == \"tests\"", "pytest-timeout ; extra == \"tests\"", "pytest-xdist ; extra == \"tests\"", "setuptools ; extra == \"tests\"", "trove-classifiers (>=2024.10.12) ; extra == \"tests\""]
+xmp = ["defusedxml ; extra == \"xmp\""]
 
 [[package]]
 name = "pkginfo"
